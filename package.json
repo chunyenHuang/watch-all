@@ -23,7 +23,7 @@
     "@babel/eslint-parser": "^7.28.6",
     "@babel/preset-react": "^7.28.5",
     "@vitejs/plugin-react": "^5.2.0",
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "eslint-config-google": "^0.14.0",
     "eslint-plugin-react": "^7.37.5",
     "gh-pages": "^6.3.0",
